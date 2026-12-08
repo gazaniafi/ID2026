@@ -1,0 +1,33 @@
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  background-color: #f8f5ed;
+  color: #333333;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+h1 {
+  color: #245e58;
+  font-size: 32px;
+  font-weight: bold;
+  text-align: center;
+}
+
+h2 {
+  color: #874e30;
+  font-size: 22px;
+}
+
+p {
+  text-align: center;
+  font-size: 18px;
+}
+
+ul {
+  background-color: #e7efe9;
+}
+
+strong {
+  color: #245e58;
+  font-weight: bold;
+}

@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f7f8;
+  color: #263238;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+header {
+  background-color: #245b63;
+  color: white;
+  padding: 28px 5%;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 32px;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+  list-style: none;
+  margin-right: 24px;
+}
+
+nav a {
+  color: white;
+}
+
+main {
+  width: 90%;
+  max-width: 760px;
+  margin: 32px auto;
+}
+
+section,
+article {
+  background-color: white;
+  border-left: 5px solid #57a3a0;
+  margin-bottom: 24px;
+  padding: 20px 24px;
+}
+
+h2 {
+  border-bottom: 1px solid #cddbdc;
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+
+h3 {
+  font-size: 18px;
+  margin: 20px 0 8px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+footer {
+  background-color: #e2e9ea;
+  padding: 20px 5%;
+  text-align: center;
+}
+
+footer a {
+  color: #245b63;
+}

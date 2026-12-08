@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+        }
+        .flex-box {
+            background-color: #eee;
+            padding: 10px;
+            display: flex;
+            align-items: stretch;
+            justify-content: flex-start;
+            flex-direction: row;
+            flex-wrap: wrap;
+            height: 100vh;
+            align-content: flex-start;
+        }
+        .flex-item {
+            padding: 10px;
+            color: #fff;
+            margin: 10px;
+            border-radius: 5px;
+            width: 40%;
+        }
+        .item1 {background-color: blue;}
+        .item2 {background-color: green;}
+        .item3 {background-color: darkblue;}
+        .item4 {background-color: darkred;}
+    </style>
+</head>
+<body>
+    <div class="flex-box">
+        <div class="flex-item item1">
+            1. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem, nesciunt.
+        </div>
+        <div class="flex-item item2">
+            2. Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque quos sapiente nulla earum, vero placeat molestias odio rem ipsam eaque.
+        </div>
+        <div class="flex-item item3">
+            3. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint, recusandae.
+        </div>
+        <div class="flex-item item4">
+            4. Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae minus dolorum unde quasi aperiam, harum incidunt laborum cumque sed ex?
+        </div>
+    </div>
+</body>
+</html>
